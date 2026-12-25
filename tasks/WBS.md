@@ -254,40 +254,40 @@ Finally, after finishing coding the projects we run the whole project to test it
 
 ## Other Tasks
 
-- [x] **Git Repository Initialization** (done) — high priority
-- [x] **Unit & Integration Testing** (done) — high priority
-- [x] **Farm Dashboard UI** (done) — high priority
-- [x] **Farm Dashboard UI** (done) — high priority
-- [x] **Weather API Integration** (done) — medium priority
+- [x] **Farm Dashboard UI** (done) — high priority, due 2026-11-02
+- [x] **Farm Dashboard UI** (done) — high priority, due 2026-11-04
+- [x] **Weather API Integration** (done) — medium priority, due 2026-11-06
+- [x] **Entity Relationship Mapping** (done) — high priority
 - [x] **JWT Implementation** (done) — high priority
 - [x] **Git Repository Setup** (done) — high priority
-- [x] **Entity Relationship Mapping** (done) — high priority
+- [x] **Forum CRUD Operations** (done) — medium priority
+- [x] **Unit & Integration Testing** (done) — high priority
 - [x] **Cloud Hosting Setup** (done) — high priority
 - [x] **User Management View** (done) — medium priority
-- [x] **Unit & Integration Testing** (done) — high priority
 - [x] **Farm Dashboard UI** (done) — high priority
-- [x] **Forum CRUD Operations** (done) — medium priority
+- [x] **JWT/Session Management** (done) — high priority
 - [x] **ER Diagram Creation** (done) — high priority
 - [x] **Farmer Controller** (done) — high priority
-- [x] **JWT/Session Management** (done) — high priority
+- [x] **MVC Workflow Mapping** (done) — high priority
+- [x] **User Management Panel** (done) — medium priority
 - [x] **API Service Layer** (done) — high priority
 - [x] **Table Creation** (done) — high priority
-- [x] **MVC Workflow Mapping** (done) — high priority
 - [x] **Cloud Deployment** (done) — high priority
 - [x] **User Management UI** (done) — medium priority
-- [x] **User Management Panel** (done) — medium priority
-- [x] **ER Diagram Creation** (done) — high priority
 - [x] **Weather API Integration** (done) — medium priority
-- [x] **Controller Logic** (done) — high priority
+- [x] **ER Diagram Creation** (done) — high priority
 - [x] **JWT/Session Implementation** (done) — high priority
+- [x] **Controller Logic** (done) — high priority
 - [x] **UAT (User Acceptance Testing)** (done) — high priority
-- [x] **API Service Layer** (done) — high priority
-- [x] **Migration Scripts** (done) — high priority
 - [x] **API Consumption** (done) — high priority
-- [x] **Weather API Integration** (done) — high priority
+- [x] **API Service Layer** (done) — high priority
+- [x] **Unit & Integration Testing** (done) — high priority
+- [x] **Migration Scripts** (done) — high priority
 - [x] **Cloud Hosting Setup** (done) — high priority
+- [x] **User Story Mapping** (done) — high priority, due 2026-11-01
+- [x] **Git Repository Initialization** (done) — high priority
+- [x] **Weather API Integration** (done) — high priority
 - [x] **Migration Scripts** (done) — medium priority
-- [x] **User Story Mapping** (done) — high priority
 - [x] **Content CMS** (done) — low priority
 - [x] **API Endpoint Specification** (done) — medium priority
 - [x] **State Management** (done) — medium priority
@@ -321,8 +321,8 @@ Finally, after finishing coding the projects we run the whole project to test it
 - [x] **Content Moderation Tool** (done) — low priority
 - [x] **Data Dictionary** (done) — medium priority
 - [x] **Admin Controller** (done) — medium priority
-- [x] **Real-time Field Alert System** (done) — high priority
-- [x] **Resource Planning Calculator** (done) — medium priority
+- [x] **Crop Health Monitoring Module** (done) — high priority
 - [x] **Field Mapping Integration** (done) — low priority
 - [x] **Expert Advice Booking System** (done) — medium priority
-- [x] **Crop Health Monitoring Module** (done) — high priority
+- [x] **Resource Planning Calculator** (done) — medium priority
+- [x] **Real-time Field Alert System** (done) — high priority
